@@ -53,6 +53,20 @@ Tôi là một kỹ sư hệ thống theo đuổi triết lý **"thực chứng 
 
 <br>
 
+## 🛠️ Selected projects / Dự án nổi bật
+
+[![D2F-Sync · Docker](https://img.shields.io/badge/D2F--Sync-Docker-22d3a5?style=flat-square&logo=docker&logoColor=22d3a5&labelColor=0e1420)](https://github.com/tdev8x/D2F-Sync)
+
+Schedule Docker backups and test restores in a separate directory.<br>
+*Đặt lịch sao lưu dữ liệu Docker và thử khôi phục vào thư mục riêng.*
+
+[![TLab Monitor · n8n](https://img.shields.io/badge/TLab_Monitor-n8n-22d3a5?style=flat-square&logo=n8n&logoColor=22d3a5&labelColor=0e1420)](https://github.com/tdev8x/tlab-monitor)
+
+Route Prometheus alerts to n8n and review recovery actions from your phone.<br>
+*Chuyển cảnh báo Prometheus đến n8n và duyệt thao tác khôi phục ngay trên điện thoại.*
+
+<br>
+
 ## 📝 Latest Tech Notes / Bài viết mới nhất (Auto-Sync)
 
 <!-- BLOG-POST-LIST:START -->
