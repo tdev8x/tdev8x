@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 214" width="920" height="214" role="img" aria-labelledby="title desc">
+<title id="title">Tâm Phạm · Software &amp; Infrastructure Engineer</title>
+<desc id="desc">A homelab terminal prompt alongside three connected infrastructure layers.</desc>
+<defs>
+  <linearGradient id="back" x2="1" y2=".25"><stop stop-color="#0c1422"/><stop offset="1" stop-color="#0c2430"/></linearGradient>
+  <linearGradient id="top" x2="1" y2="1"><stop stop-color="#1f817a"/><stop offset="1" stop-color="#10383f"/></linearGradient>
+  <pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#75d8cc" opacity=".22"/></pattern>
+  <style>@keyframes blink{0%,46%{opacity:1}54%,100%{opacity:.12}}@media(prefers-reduced-motion:no-preference){#cursor{animation:blink 1.35s infinite alternate}}</style>
+</defs>
+<rect width="920" height="214" fill="url(#back)" rx="16"/>
+<rect x="545" width="368" height="210" fill="url(#dots)"/>
+<g font-family="Consolas, 'Liberation Mono', monospace" font-size="21">
+  <text x="40" y="52" fill="#61edc5">tam@homelab<tspan fill="#9bb5c8">:~$&#160;</tspan><tspan fill="#e5f2fa">whoami</tspan><tspan id="cursor" fill="#61edc5" dx="4">▍</tspan></text>
+</g>
+<g font-family="Arial, 'Liberation Sans', sans-serif">
+  <text x="38" y="123" font-size="58" font-weight="700" letter-spacing="-1.7" fill="#f7fafc">Tâm Phạm</text>
+  <text x="40" y="172" font-size="31" fill="#bcd1e1">Software &amp; Infrastructure Engineer</text>
+</g>
+<g transform="translate(758 0)">
+  <g fill="none" stroke="#338b89" stroke-width="1.5">
+    <path d="M-76 105h-46l-24-24h-33M76 105h21l18-18h21M0 44V22M0 176v16"/>
+    <g fill="#61edc5" stroke="none"><circle cx="-179" cy="81" r="4"/><circle cx="136" cy="87" r="4"/><circle cy="22" r="4"/><circle cy="192" r="4"/></g>
+  </g>
+  <g stroke="#268780" stroke-width="1.6" stroke-linejoin="round">
+<path d="M-76 134v10l76 34 76-34v-10l-76 34Z" fill="#0e2c38"/>
+<path d="M0 168v10" />
+<path d="M0 100l76 34 -76 34 -76 -34Z" fill="#103038"/>
+<path d="M-62 145l13 6" stroke="#79ffda" stroke-width="3" stroke-linecap="round" />
+</g>
+<g stroke="#30bca6" stroke-width="1.6" stroke-linejoin="round">
+<path d="M-76 105v10l76 34 76-34v-10l-76 34Z" fill="#0e2c38"/>
+<path d="M0 139v10" />
+<path d="M0 71l76 34 -76 34 -76 -34Z" fill="#104248"/>
+<path d="M-62 116l13 6" stroke="#79ffda" stroke-width="3" stroke-linecap="round" />
+</g>
+<g stroke="#61f1ca" stroke-width="1.6" stroke-linejoin="round">
+<path d="M-76 76v10l76 34 76-34v-10l-76 34Z" fill="#0e2c38"/>
+<path d="M0 110v10" />
+<path d="M0 42l76 34 -76 34 -76 -34Z" fill="url(#top)"/>
+<path d="M-62 87l13 6" stroke="#79ffda" stroke-width="3" stroke-linecap="round" />
+</g>
+  <path d="M-23 66l18 9-18 9m21 2h22" fill="none" stroke="#94ffe0" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
